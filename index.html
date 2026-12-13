@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Helps the page fit On different sized screens-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Kendra Mooney X00209120 | CA2VisDesign</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous">
+      <link rel="stylesheet" href="styles.css">
+
+
+</head>
+<body>
+  <header class="container my-3 px-4 py-4 bg-primary-subtle text-primary-emphasis rounded-3 text-center text-md-start">
+
+    <div class="row align-items-center g-4">
+      <div class="col-12 col-md-8">
+        <h1>Kendra Mooney</h1>
+        <p class="lead mb-0">Cloud Computing Student</p>
+      </div>
+  
+      <div class="col-12 col-md-4">
+        <img src="Images/Screenshot 2026-12-13 194002.png"
+             alt="PIcture of Kendra Mooney"
+             class="img-fluid rounded"
+             width="200">
+      </div>
+    </div>
+  </header>
+  
+
+  <!-- Each link jumps to the section and also has more colour  -->
+  <nav class="container my-3" aria-label="Portfolio navigation">
+    <div class="d-flex flex-wrap justify-content-center gap-2 bg-white border rounded-3 p-3">
+      <a class="btn btn-outline-primary rounded-pill" href="#about">About Me</a>
+      <a class="btn btn-outline-primary rounded-pill" href="#Education">Education</a>
+      <a class="btn btn-outline-primary rounded-pill" href="#projects">Projects</a>
+      <a class="btn btn-outline-primary rounded-pill" href="#experience">Work Experience</a>
+      <a class="btn btn-outline-primary rounded-pill" href="#skills">Skills &amp; Achievements</a>
+      <a class="btn btn-outline-primary rounded-pill" href="#contact">Contact</a>
+      <a class="btn btn-outline-primary rounded-pill" href="#interests">Hobbies &amp; Interests</a>
+    </div>
+  </nav>
+  
+
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+ 
+      <p>I study Cloud computing and I enjoyed working over the last semester in Allianz Partners doing Data Analysis</p>
+    </section>
+    <section id="Education">
+      <h2>Education</h2>
+
+      <p>I study Cloud computing at TUD Tallaght</p>
+      <button type="button" id="sort-modules" class="btn btn-outline-primary mb-3">
+        Sort modules A–Z
+      </button>
+      
+      <table id="grades-table" class="table table-striped caption-top">
+      
+        <caption>Module Grades</caption>
+        <thead>
+          <tr>
+            <th scope="col">Module</th>
+            <th scope="col">Grade</th>
+          </tr>
+        </thead>
+      
+        <tbody>
+          <tr><th colspan="2" scope="rowgroup">Year 3</th></tr>
+          <tr><td>CrossList Operation Systems</td><td>C1</td></tr>
+          <tr><td>Public Cloud Architecting</td><td>C2</td></tr>
+          <tr><td>Big Data Technologies</td><td>B2</td></tr>
+          <tr><td>Advanced Routing &amp; Switching</td><td>C3</td></tr>
+          <tr><td>CrossList Digital Transformation</td><td>B3</td></tr>
+          <tr><td>Architect on the Public Cloud</td><td>B1</td></tr>
+        </tbody>
+      
+        <tbody>
+          <tr><th colspan="2" scope="rowgroup">Year 4</th></tr>
+          <tr><td>Ethics and IT/Data Governance</td><td>C3</td></tr>
+          <tr><td>Systems Operations</td><td>C3</td></tr>
+          <tr><td>Performance Architecture</td><td>C3</td></tr>
+          <tr><td>Data Visualisation</td><td>C3</td></tr>
+          <tr><td>Private Cloud Architecture</td><td>C3</td></tr>
+          <tr><td>Cloud Final Project</td><td>TBD</td></tr>
+        </tbody>
+      </table>
+      
+<p>Please note my grades for Year 4 are based prior to final assesments</p>
+    </section>
+    <section id="projects" class="container py-4">
+      <h2>Projects</h2>
+      <div class="mb-3">
+        <label for="project-search" class="form-label">Search projects</label>
+        <input type="search" id="project-search" class="form-control"
+               placeholder="Type a keyword such as a software">
+      </div>
+      <p id="project-search-results" role="status"></p>
+      
+      <div class="row row-cols-1 row cols-md-2 g-4">
+    
+      
+        <article class="col">
+          <div class="card h-100">
+            <div class="card-body">
+        
+  
+        <h3 class="card-title">Heating tracker</h3>
+    
+        
+        <p><strong>Year 2</strong> | Visual Studio code and Google Cloud Shell</p>
+    
+
+        <p>I built A visualisation tool to track heating information such as temerature in certain rooms or buildings I built the front end on visual studio code and it was develepoed to be used by a bulding owner or maintance worker to see what rooms had heating and when they where on/ off etc. I also helpedbuld the script tht took in data from the database to then be added to the front end. Esentially it was menat to be an easy way to track heating based of specific rooms or buldings. </p>
+    
+        <p><strong>Result:</strong> I learnt a lot about trouble shooting aswell as working as part of a team.</p>
+      </div> <!-- closes card-body -->
+    </div>   <!-- closes card -->
+  </article>
+  
+      </article>
+      <article class="col">
+        <div class="card h-100">
+          <div class="card-body">
+      
+        
+        <h3>Medical Savings Dashboard</h3>
+      
+        
+        <p><strong>Main Project for my internship</strong> | I used Power BI Excel and a database</p>
+      
+       
+        <p>I built A medical savings dashboard to Hopefully save Allianz Partners money with hospitals all over the world.</p>
+      
+        
+        <p><strong>Result:</strong> I succesfully developed a Dashboard that is used globally to reduce medical costs we did this by being able to compare different hospitals in the area and using the data on why we previously got discounts to show good faith</p>
+      </div> <!-- closes card-body -->
+    </div>   <!-- closes card -->
+  </article>
+  
+      </article>
+      <article class="col">
+        <div class="card h-100">
+          <div class="card-body">
+      
+       
+        <h3>Personel Audit</h3>
+      
+        
+        <p><strong>Second Project for Allianz Partners</strong> | Excel Power BI Microsoft Power Apps</p>
+      
+       
+        <p>I built A personalised form that automatically populates an excel file to then be used on Power Bi for further Data analysis</p>
+      
+        
+        <p><strong>Result:</strong> We achieved our end goal but i learnt alot about communication and having realistic expectatons alot of things where miscommunicated which caused the project to drag along more than it shoult have</p>
+      </div> <!-- closes card-body -->
+    </div>   <!-- closes card -->
+  </article>
+  
+      </article>
+      <article class="col">
+        <div class="card h-100">
+          <div class="card-body">
+      
+       
+        <h3>Insured Lives Report</h3>
+      
+        
+        <p><strong>Main SOLO Project for Allianz Partners</strong> | Excel Power BI Microsoft Power Apps</p>
+      
+       
+        <p>I Had to re develop the way the insured lives report was done. I did this by making it more automated and cut down a vast majority of the steps i set up multiple Power Bi dashboards to do the work that was previously done in excel and power query which was very time consuming</p>
+      
+        
+        <p><strong>Result:</strong> I achieved my end goal and I learnt alot about documentation and performing in dept handovers</p>
+      </div> <!-- closes card-body -->
+    </div>   <!-- closes card -->
+  </article>
+  
+      </article>
+    </div>
+    </section>
+    <section id="experience">
+      <h2>Work Placement &amp; Experience</h2>
+    
+      
+      <h3>BI operations team intern — Allianz Partners</h3>
+      <p>End of January 2026 to End of August 2026</p>
+    
+
+      <p>During my placement, I worked on data analysis. I used Power BI,Excel,Power Apps, Power Query etc
+        to create The Medical savings dashboard,Global Stats,Auditing automation,Insured Lives Report and other tasks which helped multiple teams and make their jobs easier or ennded unnessary timely tasks.</p>
+      <p> I had to do alot of research onsome of the tools i was using as i had never heard of them before and i found youtube was a great help as i could see someone activly using a technlogy. I even used youtube to help jog my memory on certain things for example this webpage i couldnt rember how to create a button but i watched a tutorial and it helped me make this look more visually appealing instead of just having links</p>
+      </section>
+    <section id="skills">
+      <h2>Skills &amp; Achievements</h2>
+    
+      <h3>Skills</h3>
+      <ul>
+        
+        <li><strong>Data analysis:</strong> I used Power BI and excel to Simplify and finish tasks during my placement.</li>
+        <li><strong>Process automation:</strong> I used Power Apps to Create a custom Form that calculated a score as you went and then populated an excel file once submitted</li>
+        <li><strong>communication:</strong> Attending multiple online and physical meetings helped upskill my communication as i got to ask questions and was also more confident answering questions as time went on</li>
+      </ul>
+    
+      <h3>Achievements</h3>
+      <ul>
+ 
+        <li>finished my internship succesfully — At the end of August I had a few meetings to do handovers on the tasks i was ahead of and was proud of how far each project i worked on came to</li>
+      </ul>
+    </section>
+    <section id="contact">
+      <h2>Contact Me</h2>
+    
+      <p>For questions about my projects or work opportunities, you can reach me by email.</p>
+    
+  
+      <p>Email: <a href="mailto:x00209120@mytudublin.ie">x00209120@mytudublin.ie</a></p>
+
+      <p>Phone: <a href="tel:+353858015818">085 801 5818</a></p>
+      <button type="button" class="btn btn-primary"
+        data-bs-toggle="modal" data-bs-target="#contactModal">
+  Open contact details
+</button>
+
+
+    </section>
+    <section id="interests">
+      <h2>Hobbies &amp; Interests</h2>
+    
+      
+      <p>Outside college, I enjoy Running because its very important to be physically active especially in a office working enviornment</p>
+    </section>
+    
+    
+    
+    
+    
+  </main>
+  <div class="modal fade" id="contactModal" tabindex="-1"
+     aria-labelledby="contactModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5" id="contactModalTitle">Contact details</h2>
+      </div>
+      <div class="modal-body">
+        <p>Email: <a href="mailto:x00209120@mytudublin.ie">x00209120@mytudublin.ie</a></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>

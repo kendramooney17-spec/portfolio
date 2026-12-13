@@ -1,0 +1,51 @@
+/* Centers the content and leaves space at the edges on phones. */
+main {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+/* Gives each section a white panel. */
+main > section {
+  background-color: white;
+  padding: 24px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+}
+
+/* Makes section titles stand out from smaller headings. */
+main h2 {
+  color: #19344a;
+  margin-bottom: 16px;
+}
+
+main h3 {
+  font-size: 1.25rem;
+}
+
+main p,
+main li {
+  line-height: 1.6;
+}
+
+main li + li {
+  margin-top: 8px;
+}
+/* Work Placement: teal */
+#experience {
+  background-color: #eefaf7;
+  border-left: 5px solid #0f766e;
+}
+
+/* Skills & Achievements: purple */
+#skills {
+  background-color: #f5f0ff;
+  border-left: 5px solid #7c3aed;
+}
+
+/* Contact Me: blue */
+#contact {
+  background-color: #edf5ff;
+  border-left: 5px solid #2563eb;
+}
